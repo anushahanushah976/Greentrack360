@@ -1,0 +1,820 @@
+{
+  "sites": [
+    {
+      "id": "site-western-ghats",
+      "name": "Western Ghats Cloud Corridor",
+      "region": "Kodagu, Karnataka",
+      "country": "India",
+      "climateZone": "Tropical Montane",
+      "lat": 12.4244,
+      "lng": 75.7382,
+      "totalTrees": 54200,
+      "survivalRate": 95.4,
+      "biodiversityIndex": 8.9,
+      "speciesCount": 24,
+      "areaHectares": 184,
+      "imageUrl": "/src/assets/images/project_western_ghats_1796910430743.jpg",
+      "description": "Restoring fragmented watershed corridors with indigenous evergreen canopy species and contour soil-retention trenches.",
+      "ndviTimeline": [
+        { "year": 2022, "ndvi": 0.28, "canopyCoverPct": 19 },
+        { "year": 2023, "ndvi": 0.41, "canopyCoverPct": 34 },
+        { "year": 2024, "ndvi": 0.56, "canopyCoverPct": 51 },
+        { "year": 2025, "ndvi": 0.69, "canopyCoverPct": 68 },
+        { "year": 2026, "ndvi": 0.78, "canopyCoverPct": 81 }
+      ]
+    },
+    {
+      "id": "site-mangrove-delta",
+      "name": "Sundarbans Tidal Estuary",
+      "region": "South 24 Parganas",
+      "country": "India",
+      "climateZone": "Coastal Mangrove",
+      "lat": 21.9497,
+      "lng": 88.8955,
+      "totalTrees": 48900,
+      "survivalRate": 92.8,
+      "biodiversityIndex": 8.4,
+      "speciesCount": 14,
+      "areaHectares": 210,
+      "imageUrl": "/src/assets/images/project_mangrove_delta_1796910432084.jpg",
+      "description": "Blue-carbon mangrove belt buffering coastal villages against storm surges while sequestering up to 4x more carbon in tidal sediment.",
+      "ndviTimeline": [
+        { "year": 2022, "ndvi": 0.22, "canopyCoverPct": 15 },
+        { "year": 2023, "ndvi": 0.37, "canopyCoverPct": 29 },
+        { "year": 2024, "ndvi": 0.52, "canopyCoverPct": 47 },
+        { "year": 2025, "ndvi": 0.64, "canopyCoverPct": 63 },
+        { "year": 2026, "ndvi": 0.74, "canopyCoverPct": 76 }
+      ]
+    },
+    {
+      "id": "site-rift-savanna",
+      "name": "East Rift Agroforestry Belt",
+      "region": "Nakuru Basin",
+      "country": "Kenya",
+      "climateZone": "Semi-Arid Savanna",
+      "lat": -0.3031,
+      "lng": 36.08,
+      "totalTrees": 29820,
+      "survivalRate": 91.6,
+      "biodiversityIndex": 7.9,
+      "speciesCount": 16,
+      "areaHectares": 142,
+      "imageUrl": "/src/assets/images/project_savanna_corridor_1796910432449.jpg",
+      "description": "Farmer-led nitrogen-fixing agroforestry belts reducing topsoil erosion and creating drought-resilient microclimates.",
+      "ndviTimeline": [
+        { "year": 2022, "ndvi": 0.19, "canopyCoverPct": 12 },
+        { "year": 2023, "ndvi": 0.31, "canopyCoverPct": 24 },
+        { "year": 2024, "ndvi": 0.44, "canopyCoverPct": 39 },
+        { "year": 2025, "ndvi": 0.55, "canopyCoverPct": 52 },
+        { "year": 2026, "ndvi": 0.65, "canopyCoverPct": 64 }
+      ]
+    },
+    {
+      "id": "site-olympic-watershed",
+      "name": "Olympic Temperate Watershed",
+      "region": "Washington",
+      "country": "United States",
+      "climateZone": "Temperate Conifer",
+      "lat": 47.8021,
+      "lng": -123.6044,
+      "totalTrees": 15500,
+      "survivalRate": 96.7,
+      "biodiversityIndex": 8.6,
+      "speciesCount": 18,
+      "areaHectares": 96,
+      "imageUrl": "/src/assets/images/hero_forest_canopy_1796910428818.jpg",
+      "description": "Riparian cedar and fir restoration cooling salmon-bearing streams and rebuilding old-growth carbon sinks.",
+      "ndviTimeline": [
+        { "year": 2022, "ndvi": 0.42, "canopyCoverPct": 38 },
+        { "year": 2023, "ndvi": 0.51, "canopyCoverPct": 49 },
+        { "year": 2024, "ndvi": 0.62, "canopyCoverPct": 61 },
+        { "year": 2025, "ndvi": 0.73, "canopyCoverPct": 74 },
+        { "year": 2026, "ndvi": 0.82, "canopyCoverPct": 85 }
+      ]
+    }
+  ],
+  "species": [
+    {
+      "id": "sp-rosewood",
+      "commonName": "Malabar Rosewood",
+      "scientificName": "Dalbergia latifolia",
+      "nativeRegion": "Western Ghats",
+      "annualCo2Kg": 24.5,
+      "twentyYearCo2Kg": 510,
+      "survivalRatePct": 95,
+      "costUsd": 4.5,
+      "maxHeightM": 28,
+      "ecologicalRole": "Deep-rooted climax canopy hardwood supporting arboreal wildlife"
+    },
+    {
+      "id": "sp-mangrove",
+      "commonName": "Red Mangrove",
+      "scientificName": "Rhizophora mangle",
+      "nativeRegion": "Tidal Estuaries",
+      "annualCo2Kg": 31.0,
+      "twentyYearCo2Kg": 640,
+      "survivalRatePct": 93,
+      "costUsd": 3.5,
+      "maxHeightM": 15,
+      "ecologicalRole": "High-density blue-carbon sediment trap & coastal storm buffer"
+    },
+    {
+      "id": "sp-neem",
+      "commonName": "Neem Tree",
+      "scientificName": "Azadirachta indica",
+      "nativeRegion": "South Asia & Dry Tropics",
+      "annualCo2Kg": 21.8,
+      "twentyYearCo2Kg": 445,
+      "survivalRatePct": 96,
+      "costUsd": 3.0,
+      "maxHeightM": 20,
+      "ecologicalRole": "Drought-hardy shade tree enriching degraded agricultural soils"
+    },
+    {
+      "id": "sp-acacia",
+      "commonName": "Umbrella Thorn Acacia",
+      "scientificName": "Vachellia tortilis",
+      "nativeRegion": "East African Savanna",
+      "annualCo2Kg": 18.4,
+      "twentyYearCo2Kg": 380,
+      "survivalRatePct": 92,
+      "costUsd": 3.25,
+      "maxHeightM": 16,
+      "ecologicalRole": "Nitrogen-fixing pioneer species shielding crops from wind"
+    },
+    {
+      "id": "sp-douglas-fir",
+      "commonName": "Coast Douglas Fir",
+      "scientificName": "Pseudotsuga menziesii",
+      "nativeRegion": "Pacific Northwest",
+      "annualCo2Kg": 27.5,
+      "twentyYearCo2Kg": 590,
+      "survivalRatePct": 97,
+      "costUsd": 5.0,
+      "maxHeightM": 55,
+      "ecologicalRole": "Long-lived temperate carbon sink stabilizing riparian banks"
+    },
+    {
+      "id": "sp-banyan",
+      "commonName": "Indian Banyan",
+      "scientificName": "Ficus benghalensis",
+      "nativeRegion": "Indian Subcontinent",
+      "annualCo2Kg": 29.2,
+      "twentyYearCo2Kg": 615,
+      "survivalRatePct": 95,
+      "costUsd": 4.75,
+      "maxHeightM": 30,
+      "ecologicalRole": "Keystone fig species sustaining pollinators and fruit-eating birds"
+    }
+  ],
+  "trees": [
+    {
+      "id": "GT-2026-WG-0147",
+      "tagCode": "WG-0147",
+      "speciesId": "sp-rosewood",
+      "speciesName": "Malabar Rosewood",
+      "scientificName": "Dalbergia latifolia",
+      "siteId": "site-western-ghats",
+      "siteName": "Western Ghats Cloud Corridor",
+      "lat": 12.429,
+      "lng": 75.734,
+      "plantedDate": "2024-07-14",
+      "planterName": "Ananya Deshmukh",
+      "organization": "TerraPulse Labs",
+      "healthScore": 94,
+      "healthStatus": "healthy",
+      "heightCm": 218,
+      "co2AbsorbedKg": 54.6,
+      "annualCo2Kg": 24.5,
+      "adoptedByUser": true,
+      "iot": {
+        "soilMoisturePct": 58,
+        "soilTempC": 21.4,
+        "ambientTempC": 24.8,
+        "sunlightPar": 840,
+        "monthlyGrowthCm": 7.4,
+        "batteryPct": 91,
+        "lastSyncedAt": "2026-12-10 05:32 UTC"
+      },
+      "growthHistory": [
+        { "month": "Jul 24", "heightCm": 42, "co2Kg": 2.1 },
+        { "month": "Nov 24", "heightCm": 74, "co2Kg": 8.4 },
+        { "month": "Mar 25", "heightCm": 106, "co2Kg": 16.9 },
+        { "month": "Jul 25", "heightCm": 141, "co2Kg": 27.2 },
+        { "month": "Nov 25", "heightCm": 172, "co2Kg": 36.8 },
+        { "month": "Mar 26", "heightCm": 195, "co2Kg": 45.1 },
+        { "month": "Dec 26", "heightCm": 218, "co2Kg": 54.6 }
+      ],
+      "photoTimeline": [
+        {
+          "id": "ph-1",
+          "date": "2024-07-14",
+          "caption": "Sapling planted in terraced contour trench with organic compost.",
+          "heightCm": 42,
+          "imageUrl": "/src/assets/images/tree_sapling_timeline_1796910430231.jpg",
+          "recordedBy": "R. Kulkarni (Field Ranger)"
+        },
+        {
+          "id": "ph-2",
+          "date": "2025-08-19",
+          "caption": "Post-monsoon lateral branching and steady stem thickening verified.",
+          "heightCm": 152,
+          "imageUrl": "/src/assets/images/project_western_ghats_1796910430743.jpg",
+          "recordedBy": "S. Nair (Forestry Bot)"
+        }
+      ],
+      "verificationLog": [
+        {
+          "id": "v-101",
+          "timestamp": "2024-07-14 09:12:04 UTC",
+          "eventType": "PLANTED",
+          "summary": "GPS-tagged sapling planted at 12.4290, 75.7340",
+          "actor": "Field Unit WG-04",
+          "hash": "0x8b4c9e2f1a70d315c64b0e91a2f8d4e1c73b9a55",
+          "previousHash": "0x0000000000000000000000000000000000000000"
+        },
+        {
+          "id": "v-102",
+          "timestamp": "2025-11-02 14:40:18 UTC",
+          "eventType": "FIELD_AUDIT",
+          "summary": "Annual biomass & canopy audit passed (Health Score: 92)",
+          "actor": "Dr. Meera Iyer (Verifier)",
+          "hash": "0x3f71a8c4e9b2051d4a88f6c2e19d70b4a5e2c810",
+          "previousHash": "0x8b4c9e2f1a70d315c64b0e91a2f8d4e1c73b9a55"
+        },
+        {
+          "id": "v-103",
+          "timestamp": "2026-12-10 05:32:00 UTC",
+          "eventType": "IOT_CHECK",
+          "summary": "Automated LoRaWAN telemetry: Soil moisture 58%, Temp 21.4°C",
+          "actor": "Node LoRa-WG-147",
+          "hash": "0x9f4a2d7c81e53b0a6f19c4d8e2b7a105f3c8e621",
+          "previousHash": "0x3f71a8c4e9b2051d4a88f6c2e19d70b4a5e2c810"
+        }
+      ]
+    },
+    {
+      "id": "GT-2026-WG-0192",
+      "tagCode": "WG-0192",
+      "speciesId": "sp-banyan",
+      "speciesName": "Indian Banyan",
+      "scientificName": "Ficus benghalensis",
+      "siteId": "site-western-ghats",
+      "siteName": "Western Ghats Cloud Corridor",
+      "lat": 12.418,
+      "lng": 75.746,
+      "plantedDate": "2025-02-09",
+      "planterName": "Rohan Kapoor",
+      "organization": "Northwind Logistics",
+      "healthScore": 64,
+      "healthStatus": "needs_care",
+      "heightCm": 126,
+      "co2AbsorbedKg": 31.8,
+      "annualCo2Kg": 29.2,
+      "adoptedByUser": false,
+      "iot": {
+        "soilMoisturePct": 26,
+        "soilTempC": 25.9,
+        "ambientTempC": 29.6,
+        "sunlightPar": 960,
+        "monthlyGrowthCm": 3.1,
+        "batteryPct": 84,
+        "lastSyncedAt": "2026-12-10 05:30 UTC"
+      },
+      "growthHistory": [
+        { "month": "Feb 25", "heightCm": 38, "co2Kg": 1.8 },
+        { "month": "Jun 25", "heightCm": 68, "co2Kg": 8.9 },
+        { "month": "Oct 25", "heightCm": 92, "co2Kg": 16.2 },
+        { "month": "Feb 26", "heightCm": 110, "co2Kg": 23.4 },
+        { "month": "Dec 26", "heightCm": 126, "co2Kg": 31.8 }
+      ],
+      "photoTimeline": [
+        {
+          "id": "ph-201",
+          "date": "2025-02-09",
+          "caption": "Planted on sunny upper ridge with bamboo tree guard.",
+          "heightCm": 38,
+          "imageUrl": "/src/assets/images/tree_sapling_timeline_1796910430231.jpg",
+          "recordedBy": "R. Kulkarni (Field Ranger)"
+        }
+      ],
+      "verificationLog": [
+        {
+          "id": "v-201",
+          "timestamp": "2025-02-09 07:45:12 UTC",
+          "eventType": "PLANTED",
+          "summary": "Sapling registered with bamboo protective mesh",
+          "actor": "Field Unit WG-02",
+          "hash": "0x5a1e9f0c2b47d83e1f60a92c4d7b3e81a0f5c412",
+          "previousHash": "0x0000000000000000000000000000000000000000"
+        },
+        {
+          "id": "v-202",
+          "timestamp": "2026-12-10 05:30:00 UTC",
+          "eventType": "IOT_CHECK",
+          "summary": "Low soil moisture alert (26%) triggered by dry ridge wind",
+          "actor": "Node LoRa-WG-192",
+          "hash": "0x7c2d8f1b4e90a36c5d12f8a4b7e0c931d6a2b504",
+          "previousHash": "0x5a1e9f0c2b47d83e1f60a92c4d7b3e81a0f5c412"
+        }
+      ]
+    },
+    {
+      "id": "GT-2026-SM-0411",
+      "tagCode": "SM-0411",
+      "speciesId": "sp-mangrove",
+      "speciesName": "Red Mangrove",
+      "scientificName": "Rhizophora mangle",
+      "siteId": "site-mangrove-delta",
+      "siteName": "Sundarbans Tidal Estuary",
+      "lat": 21.954,
+      "lng": 88.891,
+      "plantedDate": "2024-09-22",
+      "planterName": "Priya Chatterjee",
+      "organization": "BlueHarbor Capital",
+      "healthScore": 97,
+      "healthStatus": "healthy",
+      "heightCm": 194,
+      "co2AbsorbedKg": 68.4,
+      "annualCo2Kg": 31.0,
+      "adoptedByUser": true,
+      "iot": {
+        "soilMoisturePct": 82,
+        "soilTempC": 23.1,
+        "ambientTempC": 26.2,
+        "sunlightPar": 790,
+        "monthlyGrowthCm": 8.6,
+        "batteryPct": 95,
+        "lastSyncedAt": "2026-12-10 05:28 UTC"
+      },
+      "growthHistory": [
+        { "month": "Sep 24", "heightCm": 48, "co2Kg": 3.0 },
+        { "month": "Jan 25", "heightCm": 84, "co2Kg": 14.5 },
+        { "month": "May 25", "heightCm": 118, "co2Kg": 28.0 },
+        { "month": "Sep 25", "heightCm": 148, "co2Kg": 42.1 },
+        { "month": "Mar 26", "heightCm": 173, "co2Kg": 55.6 },
+        { "month": "Dec 26", "heightCm": 194, "co2Kg": 68.4 }
+      ],
+      "photoTimeline": [
+        {
+          "id": "ph-301",
+          "date": "2024-09-22",
+          "caption": "Mangrove propagule anchored along tidal silt bank.",
+          "heightCm": 48,
+          "imageUrl": "/src/assets/images/project_mangrove_delta_1796910432084.jpg",
+          "recordedBy": "B. Mondal (Estuary Steward)"
+        }
+      ],
+      "verificationLog": [
+        {
+          "id": "v-301",
+          "timestamp": "2024-09-22 10:15:00 UTC",
+          "eventType": "PLANTED",
+          "summary": "Tidal silt propagule planted in Zone B-12",
+          "actor": "Estuary Cooperative",
+          "hash": "0x2e8a4c7f9b10d53e6a41c8f2b9d0e741a3c6b890",
+          "previousHash": "0x0000000000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "id": "GT-2026-SM-0438",
+      "tagCode": "SM-0438",
+      "speciesId": "sp-mangrove",
+      "speciesName": "Red Mangrove",
+      "scientificName": "Rhizophora mangle",
+      "siteId": "site-mangrove-delta",
+      "siteName": "Sundarbans Tidal Estuary",
+      "lat": 21.944,
+      "lng": 88.902,
+      "plantedDate": "2025-04-11",
+      "planterName": "GreenCampus Alliance",
+      "organization": "IIT Kharagpur EcoClub",
+      "healthScore": 89,
+      "healthStatus": "healthy",
+      "heightCm": 145,
+      "co2AbsorbedKg": 41.2,
+      "annualCo2Kg": 31.0,
+      "adoptedByUser": false,
+      "iot": {
+        "soilMoisturePct": 79,
+        "soilTempC": 23.5,
+        "ambientTempC": 26.8,
+        "sunlightPar": 810,
+        "monthlyGrowthCm": 7.9,
+        "batteryPct": 89,
+        "lastSyncedAt": "2026-12-10 05:25 UTC"
+      },
+      "growthHistory": [
+        { "month": "Apr 25", "heightCm": 45, "co2Kg": 2.4 },
+        { "month": "Aug 25", "heightCm": 82, "co2Kg": 13.8 },
+        { "month": "Dec 25", "heightCm": 112, "co2Kg": 25.0 },
+        { "month": "Dec 26", "heightCm": 145, "co2Kg": 41.2 }
+      ],
+      "photoTimeline": [
+        {
+          "id": "ph-401",
+          "date": "2025-04-11",
+          "caption": "Prop roots establishing strongly across tidal channel.",
+          "heightCm": 45,
+          "imageUrl": "/src/assets/images/project_mangrove_delta_1796910432084.jpg",
+          "recordedBy": "B. Mondal"
+        }
+      ],
+      "verificationLog": [
+        {
+          "id": "v-401",
+          "timestamp": "2025-04-11 08:20:00 UTC",
+          "eventType": "PLANTED",
+          "summary": "Campus cohort planting verified with dual-GPS",
+          "actor": "Estuary Cooperative",
+          "hash": "0x6d1b9e4a7c20f85d3b62e9a1c4f7d082b5e3a719",
+          "previousHash": "0x0000000000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "id": "GT-2026-ER-0821",
+      "tagCode": "ER-0821",
+      "speciesId": "sp-acacia",
+      "speciesName": "Umbrella Thorn Acacia",
+      "scientificName": "Vachellia tortilis",
+      "siteId": "site-rift-savanna",
+      "siteName": "East Rift Agroforestry Belt",
+      "lat": -0.298,
+      "lng": 36.074,
+      "plantedDate": "2025-01-18",
+      "planterName": "Samuel Kariuki",
+      "organization": "Rift Growers Co-op",
+      "healthScore": 41,
+      "healthStatus": "at_risk",
+      "heightCm": 88,
+      "co2AbsorbedKg": 19.6,
+      "annualCo2Kg": 18.4,
+      "adoptedByUser": false,
+      "iot": {
+        "soilMoisturePct": 18,
+        "soilTempC": 29.4,
+        "ambientTempC": 33.1,
+        "sunlightPar": 1120,
+        "monthlyGrowthCm": 1.2,
+        "batteryPct": 76,
+        "lastSyncedAt": "2026-12-10 05:19 UTC"
+      },
+      "growthHistory": [
+        { "month": "Jan 25", "heightCm": 35, "co2Kg": 1.5 },
+        { "month": "May 25", "heightCm": 58, "co2Kg": 6.8 },
+        { "month": "Sep 25", "heightCm": 74, "co2Kg": 12.1 },
+        { "month": "Dec 26", "heightCm": 88, "co2Kg": 19.6 }
+      ],
+      "photoTimeline": [
+        {
+          "id": "ph-501",
+          "date": "2025-01-18",
+          "caption": "Planted along windbreak hedgerow with straw mulch ring.",
+          "heightCm": 35,
+          "imageUrl": "/src/assets/images/project_savanna_corridor_1796910432449.jpg",
+          "recordedBy": "W. Mwangi"
+        }
+      ],
+      "verificationLog": [
+        {
+          "id": "v-501",
+          "timestamp": "2025-01-18 11:05:00 UTC",
+          "eventType": "PLANTED",
+          "summary": "Agroforestry boundary sapling tagged",
+          "actor": "Rift Growers Co-op",
+          "hash": "0x4c9e2a7b1d60f38c5e14b9d2a7f0c638e1b4d927",
+          "previousHash": "0x0000000000000000000000000000000000000000"
+        },
+        {
+          "id": "v-502",
+          "timestamp": "2026-12-10 05:19:00 UTC",
+          "eventType": "IOT_CHECK",
+          "summary": "Critical moisture deficit (18%) — irrigation crew queued",
+          "actor": "Node LoRa-ER-821",
+          "hash": "0x1a7f4d9c2b80e51a6c39d8f1b4e7a025c9d3e614",
+          "previousHash": "0x4c9e2a7b1d60f38c5e14b9d2a7f0c638e1b4d927"
+        }
+      ]
+    },
+    {
+      "id": "GT-2026-ER-0844",
+      "tagCode": "ER-0844",
+      "speciesId": "sp-neem",
+      "speciesName": "Neem Tree",
+      "scientificName": "Azadirachta indica",
+      "siteId": "site-rift-savanna",
+      "siteName": "East Rift Agroforestry Belt",
+      "lat": -0.308,
+      "lng": 36.086,
+      "plantedDate": "2024-11-04",
+      "planterName": "Elena Rostova",
+      "organization": "TerraPulse Labs",
+      "healthScore": 88,
+      "healthStatus": "healthy",
+      "heightCm": 176,
+      "co2AbsorbedKg": 42.9,
+      "annualCo2Kg": 21.8,
+      "adoptedByUser": false,
+      "iot": {
+        "soilMoisturePct": 44,
+        "soilTempC": 24.8,
+        "ambientTempC": 28.4,
+        "sunlightPar": 980,
+        "monthlyGrowthCm": 6.2,
+        "batteryPct": 90,
+        "lastSyncedAt": "2026-12-10 05:22 UTC"
+      },
+      "growthHistory": [
+        { "month": "Nov 24", "heightCm": 40, "co2Kg": 2.0 },
+        { "month": "Apr 25", "heightCm": 86, "co2Kg": 12.6 },
+        { "month": "Sep 25", "heightCm": 130, "co2Kg": 25.4 },
+        { "month": "Dec 26", "heightCm": 176, "co2Kg": 42.9 }
+      ],
+      "photoTimeline": [
+        {
+          "id": "ph-601",
+          "date": "2024-11-04",
+          "caption": "Healthy neem canopy shading intercropped legumes.",
+          "heightCm": 40,
+          "imageUrl": "/src/assets/images/project_savanna_corridor_1796910432449.jpg",
+          "recordedBy": "W. Mwangi"
+        }
+      ],
+      "verificationLog": [
+        {
+          "id": "v-601",
+          "timestamp": "2024-11-04 06:50:00 UTC",
+          "eventType": "PLANTED",
+          "summary": "Planted in Plot C-09 with organic mulch ring",
+          "actor": "Rift Growers Co-op",
+          "hash": "0x8e3b7f1d4a90c26e5f81a3d7b9c0e412f6a8d305",
+          "previousHash": "0x0000000000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "id": "GT-2026-OW-1102",
+      "tagCode": "OW-1102",
+      "speciesId": "sp-douglas-fir",
+      "speciesName": "Coast Douglas Fir",
+      "scientificName": "Pseudotsuga menziesii",
+      "siteId": "site-olympic-watershed",
+      "siteName": "Olympic Temperate Watershed",
+      "lat": 47.806,
+      "lng": -123.598,
+      "plantedDate": "2024-05-12",
+      "planterName": "Marcus Vance",
+      "organization": "Cascadia Timber Trust",
+      "healthScore": 96,
+      "healthStatus": "healthy",
+      "heightCm": 234,
+      "co2AbsorbedKg": 63.1,
+      "annualCo2Kg": 27.5,
+      "adoptedByUser": false,
+      "iot": {
+        "soilMoisturePct": 66,
+        "soilTempC": 11.8,
+        "ambientTempC": 13.4,
+        "sunlightPar": 620,
+        "monthlyGrowthCm": 7.8,
+        "batteryPct": 93,
+        "lastSyncedAt": "2026-12-10 05:34 UTC"
+      },
+      "growthHistory": [
+        { "month": "May 24", "heightCm": 46, "co2Kg": 2.6 },
+        { "month": "Nov 24", "heightCm": 92, "co2Kg": 13.1 },
+        { "month": "May 25", "heightCm": 144, "co2Kg": 28.4 },
+        { "month": "Nov 25", "heightCm": 188, "co2Kg": 44.2 },
+        { "month": "Dec 26", "heightCm": 234, "co2Kg": 63.1 }
+      ],
+      "photoTimeline": [
+        {
+          "id": "ph-701",
+          "date": "2024-05-12",
+          "caption": "Conifer sapling planted in cedar-nurse micro-site.",
+          "heightCm": 46,
+          "imageUrl": "/src/assets/images/tree_sapling_timeline_1796910430231.jpg",
+          "recordedBy": "D. Holloway"
+        }
+      ],
+      "verificationLog": [
+        {
+          "id": "v-701",
+          "timestamp": "2024-05-12 16:10:00 UTC",
+          "eventType": "PLANTED",
+          "summary": "Riparian buffer conifer registered",
+          "actor": "Cascadia Field Crew",
+          "hash": "0x7b5d2e9a4f10c83d6a92e1b4f7c0d583a2e6b419",
+          "previousHash": "0x0000000000000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "id": "GT-2026-OW-1118",
+      "tagCode": "OW-1118",
+      "speciesId": "sp-douglas-fir",
+      "speciesName": "Coast Douglas Fir",
+      "scientificName": "Pseudotsuga menziesii",
+      "siteId": "site-olympic-watershed",
+      "siteName": "Olympic Temperate Watershed",
+      "lat": 47.796,
+      "lng": -123.611,
+      "plantedDate": "2025-03-19",
+      "planterName": "Ananya Deshmukh",
+      "organization": "TerraPulse Labs",
+      "healthScore": 71,
+      "healthStatus": "needs_care",
+      "heightCm": 132,
+      "co2AbsorbedKg": 33.4,
+      "annualCo2Kg": 27.5,
+      "adoptedByUser": false,
+      "iot": {
+        "soilMoisturePct": 29,
+        "soilTempC": 14.1,
+        "ambientTempC": 16.5,
+        "sunlightPar": 710,
+        "monthlyGrowthCm": 4.0,
+        "batteryPct": 88,
+        "lastSyncedAt": "2026-12-10 05:31 UTC"
+      },
+      "growthHistory": [
+        { "month": "Mar 25", "heightCm": 44, "co2Kg": 2.2 },
+        { "month": "Sep 25", "heightCm": 88, "co2Kg": 15.1 },
+        { "month": "Dec 26", "heightCm": 132, "co2Kg": 33.4 }
+      ],
+      "photoTimeline": [
+        {
+          "id": "ph-801",
+          "date": "2025-03-19",
+          "caption": "Spring planting on gravelly glacial moraine slope.",
+          "heightCm": 44,
+          "imageUrl": "/src/assets/images/tree_sapling_timeline_1796910430231.jpg",
+          "recordedBy": "D. Holloway"
+        }
+      ],
+      "verificationLog": [
+        {
+          "id": "v-801",
+          "timestamp": "2025-03-19 15:40:00 UTC",
+          "eventType": "PLANTED",
+          "summary": "Upper bank fir sapling GPS logged",
+          "actor": "Cascadia Field Crew",
+          "hash": "0x9d4f1a8c3e70b52d6f18a4c9e2b7d031f5a8c620",
+          "previousHash": "0x0000000000000000000000000000000000000000"
+        }
+      ]
+    }
+  ],
+  "monthlyImpact": [
+    { "month": "Jan", "treesPlanted": 11400, "co2OffsetKg": 198400, "survivalRate": 93.4 },
+    { "month": "Feb", "treesPlanted": 13200, "co2OffsetKg": 224100, "survivalRate": 93.6 },
+    { "month": "Mar", "treesPlanted": 15900, "co2OffsetKg": 261800, "survivalRate": 93.8 },
+    { "month": "Apr", "treesPlanted": 18400, "co2OffsetKg": 298500, "survivalRate": 94.0 },
+    { "month": "May", "treesPlanted": 21100, "co2OffsetKg": 341200, "survivalRate": 94.1 },
+    { "month": "Jun", "treesPlanted": 25800, "co2OffsetKg": 389000, "survivalRate": 94.4 },
+    { "month": "Jul", "treesPlanted": 29400, "co2OffsetKg": 438900, "survivalRate": 94.5 },
+    { "month": "Aug", "treesPlanted": 33900, "co2OffsetKg": 491500, "survivalRate": 94.3 },
+    { "month": "Sep", "treesPlanted": 38700, "co2OffsetKg": 548200, "survivalRate": 94.2 },
+    { "month": "Oct", "treesPlanted": 43200, "co2OffsetKg": 612400, "survivalRate": 94.1 },
+    { "month": "Nov", "treesPlanted": 48900, "co2OffsetKg": 681900, "survivalRate": 94.2 },
+    { "month": "Dec", "treesPlanted": 54600, "co2OffsetKg": 754800, "survivalRate": 94.2 }
+  ],
+  "leaderboard": [
+    {
+      "id": "lb-1",
+      "rank": 1,
+      "name": "Ananya Deshmukh",
+      "category": "planter",
+      "location": "Bengaluru, IN",
+      "treesPlanted": 412,
+      "co2Tons": 10.4,
+      "streakDays": 48,
+      "badge": "Forest Guardian"
+    },
+    {
+      "id": "lb-2",
+      "rank": 2,
+      "name": "Samuel Kariuki",
+      "category": "planter",
+      "location": "Nakuru, KE",
+      "treesPlanted": 348,
+      "co2Tons": 8.2,
+      "streakDays": 36,
+      "badge": "Canopy Steward"
+    },
+    {
+      "id": "lb-3",
+      "rank": 3,
+      "name": "Elena Rostova",
+      "category": "planter",
+      "location": "Zurich, CH",
+      "treesPlanted": 289,
+      "co2Tons": 7.1,
+      "streakDays": 29,
+      "badge": "Canopy Steward"
+    },
+    {
+      "id": "lb-4",
+      "rank": 4,
+      "name": "Marcus Vance",
+      "category": "planter",
+      "location": "Seattle, US",
+      "treesPlanted": 215,
+      "co2Tons": 5.8,
+      "streakDays": 21,
+      "badge": "Sapling"
+    },
+    {
+      "id": "lb-5",
+      "rank": 1,
+      "name": "TerraPulse Labs",
+      "category": "company",
+      "location": "Global Operations",
+      "treesPlanted": 24800,
+      "co2Tons": 612.5,
+      "streakDays": 180,
+      "badge": "Net-Zero Partner"
+    },
+    {
+      "id": "lb-6",
+      "rank": 2,
+      "name": "BlueHarbor Capital",
+      "category": "company",
+      "location": "Mumbai / Singapore",
+      "treesPlanted": 18450,
+      "co2Tons": 489.0,
+      "streakDays": 142,
+      "badge": "Blue Carbon Lead"
+    },
+    {
+      "id": "lb-7",
+      "rank": 3,
+      "name": "Northwind Logistics",
+      "category": "company",
+      "location": "Rotterdam, NL",
+      "treesPlanted": 14200,
+      "co2Tons": 348.2,
+      "streakDays": 96,
+      "badge": "Forest Guardian"
+    },
+    {
+      "id": "lb-8",
+      "rank": 1,
+      "name": "IIT Kharagpur EcoClub",
+      "category": "campus",
+      "location": "Kharagpur, IN",
+      "treesPlanted": 6840,
+      "co2Tons": 168.4,
+      "streakDays": 84,
+      "badge": "Campus Pioneer"
+    },
+    {
+      "id": "lb-9",
+      "rank": 2,
+      "name": "Univ. of Washington Forestry",
+      "category": "campus",
+      "location": "Seattle, US",
+      "treesPlanted": 5390,
+      "co2Tons": 142.1,
+      "streakDays": 62,
+      "badge": "Forest Guardian"
+    },
+    {
+      "id": "lb-10",
+      "rank": 3,
+      "name": "Nairobi Green Scholars",
+      "category": "campus",
+      "location": "Nairobi, KE",
+      "treesPlanted": 4120,
+      "co2Tons": 98.7,
+      "streakDays": 51,
+      "badge": "Canopy Steward"
+    }
+  ],
+  "corporateDepartments": [
+    { "department": "Cloud & Infrastructure", "treesPlanted": 8420, "co2OffsetTons": 210.5, "participants": 142, "targetTons": 240 },
+    { "department": "Supply Chain & Fleet", "treesPlanted": 7150, "co2OffsetTons": 178.8, "participants": 98, "targetTons": 200 },
+    { "department": "Product & Engineering", "treesPlanted": 5380, "co2OffsetTons": 134.5, "participants": 184, "targetTons": 150 },
+    { "department": "People & Operations", "treesPlanted": 3850, "co2OffsetTons": 88.7, "participants": 76, "targetTons": 100 }
+  ],
+  "challenges": [
+    {
+      "id": "ch-dec-10",
+      "title": "Plant 10 trees this month",
+      "description": "Restore 10 native saplings across any verified watershed before month end.",
+      "targetTrees": 10,
+      "rewardBadge": "Sapling",
+      "endsInDays": 21
+    },
+    {
+      "id": "ch-biodiversity-25",
+      "title": "Multi-Biome Steward (25 trees)",
+      "description": "Sponsor at least 25 native trees spanning coastal mangrove and montane forests.",
+      "targetTrees": 25,
+      "rewardBadge": "Forest Guardian",
+      "endsInDays": 30
+    }
+  ]
+}

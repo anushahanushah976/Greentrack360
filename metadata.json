@@ -1,0 +1,6 @@
+{
+  "name": "GreenTrack 360",
+  "description": "Smart tree plantation and carbon offset monitoring platform with live IoT telemetry, interactive GIS maps, digital twins, and verified carbon accounting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
